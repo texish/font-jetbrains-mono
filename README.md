@@ -1,27 +1,17 @@
 # JetBrains Mono
 
-JetBrains Mono is a typeface made for developers, by JetBrains: Philipp Nurullin and Konstantin Bulenkov.
+JetBrains Mono is a typeface of fixed width for program code, by Philipp Nurullin and Konstantin Bulenkov at JetBrains.
 
-Scripts: Latin, Greek, Cyrillic.
+Scripts: Latin, Greek, and Cyrillic.
 
-| Folder | Styles | Version | In texish |
-|---|---|---|---|
-| `fonts/JetBrainsMono` | Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold, each upright and italic | 2.211 | `jetbrains` |
+Styles: Thin, extralight, light, regular, medium, semibold, bold, and extrabold, each upright and italic.
 
-## Where it is from
+Add it to a project:
 
-The project is at [JetBrains/JetBrainsMono](https://github.com/JetBrains/JetBrainsMono). As far as can be told, the files are an earlier build of Google Fonts: those it gives for download today are of the same version, and not the same byte for byte.
+    texish add jetbrains
 
-Nothing is changed in them for texish. They are collected here for [texish](https://github.com/texish/texish).
+and name it in the document:
 
-## In texish
+    \typeface{jetbrains}
 
-    {\typeface{jetbrains} …}
-
-It comes with texish.
-
-## License
-
-JetBrains Mono is under the SIL Open Font License 1.1. The text is in `LICENSE`, and beside the fonts in each folder.
-
-> Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+The license is the SIL Open Font License 1.1. Its text is in `LICENSE` and beside the fonts.
